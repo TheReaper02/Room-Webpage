@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  
+  <title>Frontend Mentor | Room homepage</title>
+</head>
+<body>
+  <header>
+    <div class="wrapper">
+    <button class="hamburger__icon" id="hamburger_icon">
+      <img src="./images/icon-hamburger.svg" alt="Hamburger menu icon">
+    </button>
+    <img src="./images/logo.svg" alt="Room Logo" class="logo__image">
+  </div>
+    <div class="nav__overlay" id="navOverlay"></div>
+    <nav class="main__navigation--active">
+      <button class="close__icon" id="close_icon">
+        <img src="./images/icon-close.svg" alt="Close menu icon">
+      </button>
+      <ul class="main__navigation--list">
+        <li class="main__navigation--item"><a href="#">Home</a></li>
+        <li class="main__navigation--item"><a href="#">Shop</a></li>
+        <li class="main__navigation--item"><a href="#">About</a></li>
+        <li class="main__navigation--item"><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="slider__container">
+        <div class="slider__item--active">
+          <div class="image__wrapper">
+            <picture>
+              <source srcset="./images/desktop-image-hero-1.jpg" media="(min-width: 768px)">
+              <img src="./images/mobile-image-hero-1.jpg" alt="Hero image" class="slider__image">
+            </picture>
+            <div class="arrow_wrapper">
+              <button class="arrow__button"><img src="./images/icon-angle-left.svg" alt="Arrow left icon"></button>
+              <button class="arrow__button"><img src="./images/icon-angle-right.svg" alt="Arrow right icon"></button>
+            </div>
+          </div>
+          <div class="slider__content">
+            <h1>Discover innovative ways to decorate</h1>
+            <p>We provide unmatched quality, comfort, and style for property owners across the country. 
+              Our experts combine form and function in bringing your vision to life. Create a room in your 
+              own style with our collection and make your property a reflection of you and what you love.</p>
+            <button>Shop now <span class="icon__arrow"><img src="./images/icon-arrow.svg" alt=""></span></button>
+          </div>
+        </div>
+
+        <div class="slider__item">
+          <div class="image__wrapper">
+            <picture><source srcset="./images/desktop-image-hero-2.jpg" media="(min-width: 768px)">
+            <img src="./images/mobile-image-hero-2.jpg" alt="Hero image" class="slider__image">
+            </picture>
+            <div class="arrow_wrapper">
+              <button class="arrow__button"><img src="./images/icon-angle-left.svg" alt="Arrow left icon"></button>
+              <button class="arrow__button"><img src="./images/icon-angle-right.svg" alt="Arrow right icon"></button>
+            </div>
+          </div>
+          <div class="slider__content">
+            <h1>We are available all across the globe</h1>
+            <p>With stores all over the world, it's easy for you to find furniture for your home or place of business. 
+              Locally, we’re in most major cities throughout the country. Find the branch nearest you using our 
+              store locator. Any questions? Don't hesitate to contact us today.</p>
+            <button>Shop now <span class="icon__arrow"><img src="./images/icon-arrow.svg" alt=""></span></button>
+          </div>
+        </div>
+
+        <div class="slider__item">
+          <div class="image__wrapper">
+            <picture><source srcset="./images/desktop-image-hero-3.jpg" media="(min-width: 768px)">
+            <img src="./images/mobile-image-hero-3.jpg" alt="Hero image" class="slider__image">
+            </picture>
+            <div class="arrow_wrapper">
+              <button class="arrow__button"><img src="./images/icon-angle-left.svg" alt="Arrow left icon"></button>
+              <button class="arrow__button"><img src="./images/icon-angle-right.svg" alt="Arrow right icon"></button>
+            </div>
+          </div>
+          <div class="slider__content">
+            <h1>Manufactured with the best materials</h1>
+            <p>Our modern furniture store provide a high level of quality. Our company has invested in advanced technology 
+              to ensure that every product is made as perfect and as consistent as possible. With three decades of 
+              experience in this industry, we understand what customers want for their home and office.</p>
+            <button>Shop now <span class="icon__arrow"><img src="./images/icon-arrow.svg" alt=""></span></button>
+          </div>
+        </div>
+      </div>
+    </header>
+  <main>
+    <section class="main__hero">
+      <div class="hero__image">
+        <img src="./images/image-about-dark.jpg" alt="About our furniture image">
+      </div>
+      <div class="hero__content">
+        <h2 class="hero__content--title">About our furniture</h2>
+        <p class="hero__content--description">Our multifunctional collection blends design and function to suit your individual taste.
+          Make each room unique, or pick a cohesive theme that best express your interests and what
+          inspires you. Find the furniture pieces you need, from traditional to contemporary styles
+          or anything in between. Product specialists are available to help you create your dream space.</p>
+      </div>
+      <div class="hero__image2">
+        <img src="./images/image-about-light.jpg" alt="About our furniture image">
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

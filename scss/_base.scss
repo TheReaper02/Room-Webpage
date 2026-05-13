@@ -1,0 +1,19 @@
+@use 'variables' as v;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  //outline: 1px solid red;
+}
+
+body {
+    display: block;
+    font-family: v.$font-spartan;
+    font-size: 16px;
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1440px; // No other choice but to cap the body width since I had no high quality images :(
+}

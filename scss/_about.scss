@@ -1,0 +1,119 @@
+@use 'variables' as v;
+
+.main__hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3.5rem;
+    width: 100%;
+
+    .hero__image {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+
+        img {
+            width: 100%;
+        }
+    }
+
+    .hero__content {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        padding: 1.5rem;
+        gap: 0.2rem;
+
+        .hero__content--title {
+            font-size: 1.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2rem;
+            font-weight: 600;
+            font-family: v.$font-spartan;
+            margin-bottom: 2rem;
+        }
+
+        .hero__content--description {
+            color: v.$color-grey500;
+            line-height: 1.5;
+            font-size: 1.2rem;
+        }
+    }
+    
+    .hero__image2 {
+        width: 100%;
+        height: auto;
+        img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+    }
+}
+
+@media (min-width: 768px) {
+    .main__hero {
+        max-width: 1440px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr; 
+
+        .hero__image,
+        .hero__image2 {
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+        }
+
+        .hero__content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            .main__hero {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr; 
+                max-width: 1440px;
+                margin: 0 auto;
+
+                .hero__image,
+                .hero__image2 {
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        display: block;
+                    }
+                }
+
+                .hero__content {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    padding: 3rem;
+
+                    .hero__content--title {
+                        font-size: 2rem;
+                        font-family: v.$font-spartan;
+                        font-weight: 700;
+                        letter-spacing: 0.2em;
+                        text-transform: uppercase;
+                        margin-bottom: 1.5rem;
+                    }
+
+                    .hero__content--description {
+                        color: v.$color-grey500;
+                        line-height: 1.7;
+                        font-size: 1rem;
+                        font-family: v.$font-spartan;
+                        font-weight: 500;
+                    }
+                }
+            }
+            }
+        }
+    }
